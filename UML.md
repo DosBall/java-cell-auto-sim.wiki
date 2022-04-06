@@ -1,9 +1,8 @@
+# Class diagram
+
+![image](https://user-images.githubusercontent.com/60076435/161876378-0bc7e566-4897-49a6-9d98-2ffa2ca99b3e.png)
+
 # Sequence diagram
 
 ![image](https://user-images.githubusercontent.com/60076435/161874191-5406e61d-e5be-46f2-aea2-e6b2e1a806e5.png)
 
-Ссылка: https://sequencediagram.org/index.html#initialData=C4S2BsFMAICsEMBu8C0BjS5wvgV2APYoDOIAtgFAUAO8ATqGiLQHbDQCqxkdN9jzeG2gBhAiwBmIAOZ8GIJq3YAxEJgAmcgUugAlXFGJVa8xUPYjM4AMpo6kSCy0LBw1YeP8XOrjwCSLNT4VL50KAB8YpIyAFwiABYECjBo4hK40rh08KDiRqERqhpx9jkwxMDZDNCpLOpgIOIUBeH6hjH6TlFS0hFtkMQxACrwANYpaTIUxLQYFPDg7LqQaFmkTUXg6n0GA8Nj5cD80NQEpLlO-cSFalsxHNTqZTVWRpvbkVa29o4x9hL2YjxaDAeLlOwOJwzeBzRyaaFzAoRUIBILAGIABTw3GgADJoNYkDAnkcKO8ADwoFAowL4GKExDEnLwaazSDNbhhSKTaT0wjUaDSeBkSBAA
-
-# Class diagram
-
-![image](https://user-images.githubusercontent.com/60076435/161876378-0bc7e566-4897-49a6-9d98-2ffa2ca99b3e.png)
