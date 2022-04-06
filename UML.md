@@ -1,4 +1,4 @@
-# 
+# Sequence diagram
 
 ![image](https://user-images.githubusercontent.com/60076435/161874191-5406e61d-e5be-46f2-aea2-e6b2e1a806e5.png)
 
