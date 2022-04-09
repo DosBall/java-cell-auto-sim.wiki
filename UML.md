@@ -1,8 +1,8 @@
 # Class diagram
 
-![image](https://user-images.githubusercontent.com/60076435/161876378-0bc7e566-4897-49a6-9d98-2ffa2ca99b3e.png)
+![image](https://user-images.githubusercontent.com/60076435/162553356-d087f3e2-7bdf-4f4e-9254-21264e1c3380.png)
 
 # Sequence diagram
 
-![image](https://user-images.githubusercontent.com/60076435/161874191-5406e61d-e5be-46f2-aea2-e6b2e1a806e5.png)
+![image](https://user-images.githubusercontent.com/60076435/162553348-6f1c563f-da98-4307-a6f5-f50e2245b158.png)
 
